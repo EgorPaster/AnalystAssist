@@ -1,0 +1,9 @@
+{
+  "name": "analytics-trainer",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Браузерный тренажёр аналитического мышления: графики, метрики, кейсы",
+  "scripts": {
+    "test": "node tests/generators.test.js"
+  }
+}
